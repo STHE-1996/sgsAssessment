@@ -28,10 +28,6 @@ public class Task {
 
     private LocalDate createdDate;
 
-    // Link to User
-//    @ManyToOne
-//    @JoinColumn(name = "assigned_user_id", referencedColumnName = "id")
-//    private User user;
 
 
     @ManyToOne
